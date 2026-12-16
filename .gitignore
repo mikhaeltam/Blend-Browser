@@ -1,0 +1,3 @@
+addon/
+__pycache__/
+*.pyc
